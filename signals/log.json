@@ -4580,6 +4580,7 @@
   "version": "v2",
   "momentum": "down",
   "time_utc": "2026-11-30T14:40:47+00:00",
-  "status": "open"
+  "status": "win",
+  "closed_utc": "2026-12-01T05:02:10+00:00"
  }
 ]
