@@ -1,6 +1,6 @@
 {
  "start": "2026-11-19T21:49:02.073262+00:00",
- "cursor": "2026-12-01T23:30:00+00:00",
+ "cursor": "2026-12-02T18:45:00+00:00",
  "signals": [
   {
    "id": "nanda-v2-202611192315",
@@ -121,6 +121,30 @@
    "sl": 3490.10186,
    "tp": 3428.7644,
    "strategy_taken": true
+  },
+  {
+   "id": "nanda-v2-202612012345",
+   "time": "2026-12-01T23:45:00+00:00",
+   "support": 3603.99322,
+   "breakdown_utc": "2026-12-01T23:15:00+00:00",
+   "retest_high": 3604.97197,
+   "entry": 3598.93537,
+   "distance": 6.4366,
+   "sl": 3605.37197,
+   "tp": 3586.06217,
+   "strategy_taken": true
+  },
+  {
+   "id": "nanda-v2-202612020015",
+   "time": "2026-12-02T00:15:00+00:00",
+   "support": 3598.15774,
+   "breakdown_utc": "2026-12-01T23:45:00+00:00",
+   "retest_high": 3603.47375,
+   "entry": 3595.32627,
+   "distance": 8.54748,
+   "sl": 3603.87375,
+   "tp": 3578.23131,
+   "strategy_taken": false
   }
  ],
  "strategy": {
@@ -163,10 +187,15 @@
     "id": "nanda-v2-202611251400",
     "reason": "tp",
     "observed_utc": "2026-11-25T15:30:00+00:00"
+   },
+   {
+    "id": "nanda-v2-202612012345",
+    "reason": "tp",
+    "observed_utc": "2026-12-02T00:45:00+00:00"
    }
   ],
   "margin_skips": 0,
-  "overlap_skips": 3
+  "overlap_skips": 4
  },
  "accounts": {
   "0.1 lot · Unlimited": {
@@ -183,7 +212,7 @@
      "balance": 0.0
     }
    ],
-   "margin_skips": 9,
+   "margin_skips": 11,
    "overlap_skips": 0
   },
   "0.05 lot · Unlimited": {
@@ -221,7 +250,7 @@
      "balance": 0.8133
     }
    ],
-   "margin_skips": 4,
+   "margin_skips": 6,
    "overlap_skips": 2
   }
  },
