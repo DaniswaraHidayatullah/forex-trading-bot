@@ -4598,6 +4598,24 @@
   "version": "v2",
   "momentum": "down",
   "time_utc": "2026-12-04T10:07:38+00:00",
+  "status": "win",
+  "closed_utc": "2026-12-04T19:00:05+00:00"
+ },
+ {
+  "id": "1faf41e4",
+  "symbol": "XAUUSD",
+  "profile": "MeanRev",
+  "side": "sell",
+  "entry": 3766.9,
+  "sl": 3780.42,
+  "tp": 3739.88,
+  "rr": 2.0,
+  "risk_usd": 2.7,
+  "reward_usd": 5.41,
+  "confidence": 2,
+  "version": "v2",
+  "momentum": "down",
+  "time_utc": "2026-12-04T19:00:16+00:00",
   "status": "open"
  }
 ]
