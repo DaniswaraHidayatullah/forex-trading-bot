@@ -1,6 +1,6 @@
 {
  "start": "2026-11-19T21:49:02.073262+00:00",
- "cursor": "2026-12-08T14:45:00+00:00",
+ "cursor": "2026-12-09T01:00:00+00:00",
  "signals": [
   {
    "id": "nanda-v2-202611192315",
@@ -145,6 +145,18 @@
    "sl": 3603.87375,
    "tp": 3578.23131,
    "strategy_taken": false
+  },
+  {
+   "id": "nanda-v2-202612082130",
+   "time": "2026-12-08T21:30:00+00:00",
+   "support": 3759.53983,
+   "breakdown_utc": "2026-12-08T21:00:00+00:00",
+   "retest_high": 3759.9639,
+   "entry": 3758.30403,
+   "distance": 5.0,
+   "sl": 3763.30403,
+   "tp": 3748.30403,
+   "strategy_taken": true
   }
  ],
  "strategy": {
@@ -192,6 +204,11 @@
     "id": "nanda-v2-202612012345",
     "reason": "tp",
     "observed_utc": "2026-12-02T00:45:00+00:00"
+   },
+   {
+    "id": "nanda-v2-202612082130",
+    "reason": "sl",
+    "observed_utc": "2026-12-09T00:30:00+00:00"
    }
   ],
   "margin_skips": 0,
@@ -212,7 +229,7 @@
      "balance": 0.0
     }
    ],
-   "margin_skips": 11,
+   "margin_skips": 12,
    "overlap_skips": 0
   },
   "0.05 lot · Unlimited": {
@@ -250,7 +267,7 @@
      "balance": 0.8133
     }
    ],
-   "margin_skips": 6,
+   "margin_skips": 7,
    "overlap_skips": 2
   }
  },
