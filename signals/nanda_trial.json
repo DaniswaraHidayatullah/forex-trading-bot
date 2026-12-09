@@ -1,6 +1,6 @@
 {
  "started_utc": "2026-11-19T21:49:02+00:00",
- "last_candle_utc": "2026-12-09 00:45:00",
+ "last_candle_utc": "2026-12-09 12:15:00",
  "entries": [
   {
    "id": "nanda-v1-202611192300",
@@ -1009,22 +1009,46 @@
    "late": true,
    "exit_candle_utc": "2026-12-09T00:00:00+00:00",
    "result_r": -1
+  },
+  {
+   "id": "nanda-v1-202612090200",
+   "setup": "nanda_v1",
+   "symbol": "XAUUSD",
+   "side": "sell",
+   "paper": true,
+   "breakdown_utc": "2026-12-09T01:45:00+00:00",
+   "breakdown_close": 3745.66336,
+   "candle_utc": "2026-12-09T02:00:00+00:00",
+   "entry_candle_utc": "2026-12-09T02:00:00+00:00",
+   "monitor_from_utc": "2026-12-09T02:15:00+00:00",
+   "entry": 3746.89392,
+   "sl": 3747.39392,
+   "tp": 3745.89392,
+   "sl_pips": 50,
+   "tp_pips": 100,
+   "rr": 2,
+   "spread_assumed": 0.3,
+   "pip_price": 0.01,
+   "status": "loss",
+   "late": true,
+   "exit_candle_utc": "2026-12-09T02:00:00+00:00",
+   "result_r": -1
   }
  ],
  "pip_price": 0.01,
  "summary": {
-  "signals": 42,
-  "closed": 42,
+  "signals": 43,
+  "closed": 43,
   "open": 0,
   "win": 1,
-  "loss": 41,
+  "loss": 42,
   "unknown": 0,
   "expired": 0,
-  "win_rate_pct": 2.4,
-  "net_r": -39,
-  "expectancy_r": -0.929,
-  "max_drawdown_r": 39,
+  "win_rate_pct": 2.3,
+  "net_r": -40,
+  "expectancy_r": -0.93,
+  "max_drawdown_r": 40,
   "profit_factor": 0.05,
-  "late": 39
+  "late": 40
  }
 }
