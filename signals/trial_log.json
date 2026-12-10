@@ -1,6 +1,6 @@
 {
  "started_utc": "2026-11-19T13:43:30+00:00",
- "last_candle_utc": "2026-12-09 12:15:00",
+ "last_candle_utc": "2026-12-10 03:15:00",
  "entries": [
   {
    "id": "paper-trend-202611200615",
@@ -702,6 +702,28 @@
    "paper": true,
    "late": true,
    "exit_candle_utc": "2026-12-06T22:55:57.802774+00:00"
+  },
+  {
+   "id": "paper-range-202612091915",
+   "symbol": "XAUUSD",
+   "setup": "range",
+   "side": "buy",
+   "candle_utc": "2026-12-09T19:15:00+00:00",
+   "entry_candle_utc": "2026-12-09T19:30:00+00:00",
+   "entry": 3735.77,
+   "sl": 3713.674,
+   "tp": 3779.96,
+   "rr": 2.0,
+   "rsi": 30.4,
+   "atr": 12.713,
+   "spread_assumed": 0.3,
+   "slippage_assumed": 0.0,
+   "risk_usd_at_02_cent_lot_assumed": 4.42,
+   "status": "win",
+   "paper": true,
+   "late": true,
+   "exit_candle_utc": "2026-12-09T19:45:00+00:00",
+   "result_r": 2.0
   }
  ]
 }
