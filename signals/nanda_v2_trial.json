@@ -1,6 +1,6 @@
 {
  "start": "2026-11-19T21:49:02.073262+00:00",
- "cursor": "2026-12-10T03:30:00+00:00",
+ "cursor": "2026-12-10T18:45:00+00:00",
  "signals": [
   {
    "id": "nanda-v2-202611192315",
@@ -157,13 +157,36 @@
    "sl": 3763.30403,
    "tp": 3748.30403,
    "strategy_taken": true
+  },
+  {
+   "id": "nanda-v2-202612101530",
+   "time": "2026-12-10T15:30:00+00:00",
+   "support": 3760.9213,
+   "breakdown_utc": "2026-12-10T15:00:00+00:00",
+   "retest_high": 3765.51956,
+   "entry": 3746.90949,
+   "distance": 19.01007,
+   "sl": 3765.91956,
+   "tp": 3708.88935,
+   "strategy_taken": true
   }
  ],
  "strategy": {
   "lot": null,
   "leverage": null,
   "balance": null,
-  "pos": null,
+  "pos": {
+   "id": "nanda-v2-202612101530",
+   "time": "2026-12-10T15:30:00+00:00",
+   "support": 3760.9213,
+   "breakdown_utc": "2026-12-10T15:00:00+00:00",
+   "retest_high": 3765.51956,
+   "entry": 3746.90949,
+   "distance": 19.01007,
+   "sl": 3765.91956,
+   "tp": 3708.88935,
+   "strategy_taken": true
+  },
   "trades": [
    {
     "id": "nanda-v2-202611192315",
@@ -229,7 +252,7 @@
      "balance": 0.0
     }
    ],
-   "margin_skips": 12,
+   "margin_skips": 13,
    "overlap_skips": 0
   },
   "0.05 lot · Unlimited": {
@@ -267,7 +290,7 @@
      "balance": 0.8133
     }
    ],
-   "margin_skips": 7,
+   "margin_skips": 8,
    "overlap_skips": 2
   }
  },
