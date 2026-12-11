@@ -1,6 +1,6 @@
 {
  "start": "2026-11-19T21:49:02.073262+00:00",
- "cursor": "2026-12-10T18:45:00+00:00",
+ "cursor": "2026-12-11T09:15:00+00:00",
  "signals": [
   {
    "id": "nanda-v2-202611192315",
@@ -169,24 +169,49 @@
    "sl": 3765.91956,
    "tp": 3708.88935,
    "strategy_taken": true
+  },
+  {
+   "id": "nanda-v2-202612102000",
+   "time": "2026-12-10T20:00:00+00:00",
+   "support": 3703.97807,
+   "breakdown_utc": "2026-12-10T19:30:00+00:00",
+   "retest_high": 3705.99534,
+   "entry": 3698.53337,
+   "distance": 7.86197,
+   "sl": 3706.39534,
+   "tp": 3682.80943,
+   "strategy_taken": true
+  },
+  {
+   "id": "nanda-v2-202612102115",
+   "time": "2026-12-10T21:15:00+00:00",
+   "support": 3695.4915,
+   "breakdown_utc": "2026-12-10T20:45:00+00:00",
+   "retest_high": 3696.72101,
+   "entry": 3693.017,
+   "distance": 5.0,
+   "sl": 3698.017,
+   "tp": 3683.017,
+   "strategy_taken": false
+  },
+  {
+   "id": "nanda-v2-202612102215",
+   "time": "2026-12-10T22:15:00+00:00",
+   "support": 3686.38241,
+   "breakdown_utc": "2026-12-10T21:30:00+00:00",
+   "retest_high": 3686.90779,
+   "entry": 3683.60618,
+   "distance": 5.0,
+   "sl": 3688.60618,
+   "tp": 3673.60618,
+   "strategy_taken": true
   }
  ],
  "strategy": {
   "lot": null,
   "leverage": null,
   "balance": null,
-  "pos": {
-   "id": "nanda-v2-202612101530",
-   "time": "2026-12-10T15:30:00+00:00",
-   "support": 3760.9213,
-   "breakdown_utc": "2026-12-10T15:00:00+00:00",
-   "retest_high": 3765.51956,
-   "entry": 3746.90949,
-   "distance": 19.01007,
-   "sl": 3765.91956,
-   "tp": 3708.88935,
-   "strategy_taken": true
-  },
+  "pos": null,
   "trades": [
    {
     "id": "nanda-v2-202611192315",
@@ -232,10 +257,25 @@
     "id": "nanda-v2-202612082130",
     "reason": "sl",
     "observed_utc": "2026-12-09T00:30:00+00:00"
+   },
+   {
+    "id": "nanda-v2-202612101530",
+    "reason": "tp",
+    "observed_utc": "2026-12-10T19:15:00+00:00"
+   },
+   {
+    "id": "nanda-v2-202612102000",
+    "reason": "tp",
+    "observed_utc": "2026-12-10T22:00:00+00:00"
+   },
+   {
+    "id": "nanda-v2-202612102215",
+    "reason": "sl",
+    "observed_utc": "2026-12-10T23:15:00+00:00"
    }
   ],
   "margin_skips": 0,
-  "overlap_skips": 4
+  "overlap_skips": 5
  },
  "accounts": {
   "0.1 lot · Unlimited": {
@@ -252,7 +292,7 @@
      "balance": 0.0
     }
    ],
-   "margin_skips": 13,
+   "margin_skips": 16,
    "overlap_skips": 0
   },
   "0.05 lot · Unlimited": {
@@ -290,7 +330,7 @@
      "balance": 0.8133
     }
    ],
-   "margin_skips": 8,
+   "margin_skips": 11,
    "overlap_skips": 2
   }
  },
