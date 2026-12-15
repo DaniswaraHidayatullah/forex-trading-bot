@@ -1,6 +1,6 @@
 {
  "start": "2026-11-19T21:49:02.073262+00:00",
- "cursor": "2026-12-14T10:00:00+00:00",
+ "cursor": "2026-12-15T07:30:00+00:00",
  "signals": [
   {
    "id": "nanda-v2-202611192315",
@@ -217,6 +217,54 @@
    "sl": 3695.07228,
    "tp": 3676.53201,
    "strategy_taken": true
+  },
+  {
+   "id": "nanda-v2-202612141530",
+   "time": "2026-12-14T15:30:00+00:00",
+   "support": 3678.3856,
+   "breakdown_utc": "2026-12-14T15:00:00+00:00",
+   "retest_high": 3682.40326,
+   "entry": 3674.70929,
+   "distance": 8.09397,
+   "sl": 3682.80326,
+   "tp": 3658.52135,
+   "strategy_taken": true
+  },
+  {
+   "id": "nanda-v2-202612141700",
+   "time": "2026-12-14T17:00:00+00:00",
+   "support": 3665.15174,
+   "breakdown_utc": "2026-12-14T16:30:00+00:00",
+   "retest_high": 3669.81698,
+   "entry": 3662.06938,
+   "distance": 8.1476,
+   "sl": 3670.21698,
+   "tp": 3645.77418,
+   "strategy_taken": false
+  },
+  {
+   "id": "nanda-v2-202612141715",
+   "time": "2026-12-14T17:15:00+00:00",
+   "support": 3664.27234,
+   "breakdown_utc": "2026-12-14T16:45:00+00:00",
+   "retest_high": 3666.8989,
+   "entry": 3660.85363,
+   "distance": 6.44527,
+   "sl": 3667.2989,
+   "tp": 3647.96309,
+   "strategy_taken": false
+  },
+  {
+   "id": "nanda-v2-202612141730",
+   "time": "2026-12-14T17:30:00+00:00",
+   "support": 3661.52832,
+   "breakdown_utc": "2026-12-14T17:00:00+00:00",
+   "retest_high": 3662.26526,
+   "entry": 3657.7263,
+   "distance": 5.0,
+   "sl": 3662.7263,
+   "tp": 3647.7263,
+   "strategy_taken": true
   }
  ],
  "strategy": {
@@ -289,10 +337,20 @@
     "id": "nanda-v2-202612140845",
     "reason": "sl",
     "observed_utc": "2026-12-14T09:00:00+00:00"
+   },
+   {
+    "id": "nanda-v2-202612141530",
+    "reason": "tp",
+    "observed_utc": "2026-12-14T17:30:00+00:00"
+   },
+   {
+    "id": "nanda-v2-202612141730",
+    "reason": "sl",
+    "observed_utc": "2026-12-14T17:45:00+00:00"
    }
   ],
   "margin_skips": 0,
-  "overlap_skips": 5
+  "overlap_skips": 7
  },
  "accounts": {
   "0.1 lot · Unlimited": {
@@ -309,7 +367,7 @@
      "balance": 0.0
     }
    ],
-   "margin_skips": 17,
+   "margin_skips": 21,
    "overlap_skips": 0
   },
   "0.05 lot · Unlimited": {
@@ -347,7 +405,7 @@
      "balance": 0.8133
     }
    ],
-   "margin_skips": 12,
+   "margin_skips": 16,
    "overlap_skips": 2
   }
  },
