@@ -1,6 +1,6 @@
 {
  "started_utc": "2026-11-19T13:43:30+00:00",
- "last_candle_utc": "2026-12-16 13:45:00",
+ "last_candle_utc": "2026-12-16 21:45:00",
  "entries": [
   {
    "id": "paper-trend-202611200615",
@@ -964,6 +964,50 @@
    "paper": true,
    "late": true,
    "exit_candle_utc": "2026-12-16T13:30:00+00:00",
+   "result_r": -1.0
+  },
+  {
+   "id": "paper-trend-202612161915",
+   "symbol": "XAUUSD",
+   "setup": "trend",
+   "side": "sell",
+   "candle_utc": "2026-12-16T19:15:00+00:00",
+   "entry_candle_utc": "2026-12-16T19:30:00+00:00",
+   "entry": 3639.725,
+   "sl": 3651.111,
+   "tp": 3616.951,
+   "rr": 2.0,
+   "rsi": 54.2,
+   "atr": 8.906,
+   "spread_assumed": 0.3,
+   "slippage_assumed": 0.0,
+   "risk_usd_at_02_cent_lot_assumed": 2.28,
+   "status": "loss",
+   "paper": true,
+   "late": true,
+   "exit_candle_utc": "2026-12-16T20:00:00+00:00",
+   "result_r": -1.0
+  },
+  {
+   "id": "paper-trend-202612162000",
+   "symbol": "XAUUSD",
+   "setup": "trend",
+   "side": "sell",
+   "candle_utc": "2026-12-16T20:00:00+00:00",
+   "entry_candle_utc": "2026-12-16T20:15:00+00:00",
+   "entry": 3644.0,
+   "sl": 3657.12,
+   "tp": 3617.761,
+   "rr": 2.0,
+   "rsi": 56.5,
+   "atr": 8.437,
+   "spread_assumed": 0.3,
+   "slippage_assumed": 0.0,
+   "risk_usd_at_02_cent_lot_assumed": 2.62,
+   "status": "loss",
+   "paper": true,
+   "late": true,
+   "exit_candle_utc": "2026-12-16T20:45:00+00:00",
    "result_r": -1.0
   }
  ]
