@@ -1,6 +1,6 @@
 {
  "started_utc": "2026-11-19T13:43:30+00:00",
- "last_candle_utc": "2026-12-18 15:00:00",
+ "last_candle_utc": "2026-12-18 19:30:00",
  "entries": [
   {
    "id": "paper-trend-202611200615",
@@ -1070,10 +1070,12 @@
    "spread_assumed": 0.3,
    "slippage_assumed": 0.0,
    "risk_usd_at_02_cent_lot_assumed": 1.77,
-   "status": "open",
+   "status": "win",
    "paper": true,
    "late": false,
-   "notified_utc": "2026-12-18T15:18:33+00:00"
+   "notified_utc": "2026-12-18T15:18:33+00:00",
+   "exit_candle_utc": "2026-12-18T16:15:00+00:00",
+   "result_r": 2.0
   }
  ]
 }
