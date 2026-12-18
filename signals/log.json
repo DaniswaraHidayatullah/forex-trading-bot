@@ -4672,5 +4672,22 @@
   "time_utc": "2026-12-17T19:50:06+00:00",
   "status": "win",
   "closed_utc": "2026-12-18T08:32:17+00:00"
+ },
+ {
+  "id": "4872012b",
+  "symbol": "XAUUSD",
+  "profile": "MeanRev",
+  "side": "buy",
+  "entry": 3632.01,
+  "sl": 3622.91,
+  "tp": 3650.19,
+  "rr": 2.0,
+  "risk_usd": 1.82,
+  "reward_usd": 3.64,
+  "confidence": 1,
+  "version": "v2",
+  "momentum": "down",
+  "time_utc": "2026-12-18T15:18:36+00:00",
+  "status": "open"
  }
 ]
