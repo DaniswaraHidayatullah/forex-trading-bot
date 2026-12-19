@@ -4690,5 +4690,22 @@
   "time_utc": "2026-12-18T15:18:36+00:00",
   "status": "win",
   "closed_utc": "2026-12-18T19:53:33+00:00"
+ },
+ {
+  "id": "a494f4ae",
+  "symbol": "BTCUSD",
+  "profile": "BTC",
+  "side": "sell",
+  "entry": 46983.13,
+  "sl": 47848.99,
+  "tp": 45251.41,
+  "rr": 2.0,
+  "risk_usd": 4.33,
+  "reward_usd": 8.66,
+  "confidence": 2,
+  "version": "v2",
+  "momentum": "up",
+  "time_utc": "2026-12-19T02:06:50+00:00",
+  "status": "open"
  }
 ]
