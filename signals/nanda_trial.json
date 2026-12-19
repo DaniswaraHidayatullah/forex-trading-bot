@@ -1,6 +1,6 @@
 {
  "started_utc": "2026-11-19T21:49:02+00:00",
- "last_candle_utc": "2026-12-19 20:15:00",
+ "last_candle_utc": "2026-12-19 21:30:00",
  "entries": [
   {
    "id": "nanda-v1-202611192300",
@@ -1770,5 +1770,6 @@
   "max_drawdown_r": 69,
   "profit_factor": 0.03,
   "late": 69
- }
+ },
+ "reported_utc": "2026-12-19T23:29:47+00:00"
 }
