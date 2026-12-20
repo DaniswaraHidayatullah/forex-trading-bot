@@ -1093,10 +1093,12 @@
    "spread_assumed": 0.3,
    "slippage_assumed": 0.0,
    "risk_usd_at_02_cent_lot_assumed": 2.42,
-   "status": "open",
+   "status": "expired",
    "paper": true,
-   "late": true
+   "late": true,
+   "exit_candle_utc": "2026-12-20T21:48:54.944636+00:00"
   }
  ],
- "finished_utc": "2026-12-19T13:43:30+00:00"
+ "finished_utc": "2026-12-19T13:43:30+00:00",
+ "reported_utc": "2026-12-20T21:48:54+00:00"
 }
