@@ -4760,6 +4760,7 @@
   "version": "v2",
   "momentum": "up",
   "time_utc": "2026-12-24T15:25:37+00:00",
-  "status": "open"
+  "status": "loss",
+  "closed_utc": "2026-12-25T14:43:16+00:00"
  }
 ]
