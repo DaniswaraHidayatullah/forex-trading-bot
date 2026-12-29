@@ -4778,6 +4778,7 @@
   "version": "v2",
   "momentum": "down",
   "time_utc": "2026-12-28T08:00:17+00:00",
-  "status": "open"
+  "status": "win",
+  "closed_utc": "2026-12-29T02:04:48+00:00"
  }
 ]
