@@ -4798,5 +4798,22 @@
   "time_utc": "2026-12-31T03:45:46+00:00",
   "status": "win",
   "closed_utc": "2026-12-31T19:00:49+00:00"
+ },
+ {
+  "id": "e93ca5dd",
+  "symbol": "BTCUSD",
+  "profile": "BTC",
+  "side": "buy",
+  "entry": 47280.01,
+  "sl": 46153.75,
+  "tp": 49532.53,
+  "rr": 2.0,
+  "risk_usd": 5.63,
+  "reward_usd": 11.26,
+  "confidence": 1,
+  "version": "v2",
+  "momentum": "down",
+  "time_utc": "2027-01-02T02:18:33+00:00",
+  "status": "open"
  }
 ]
